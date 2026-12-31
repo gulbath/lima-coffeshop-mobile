@@ -1,0 +1,19 @@
+cat << 'EOF' > .gitignore
+# Environment variables
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+EOF
